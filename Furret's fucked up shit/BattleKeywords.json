@@ -8,7 +8,7 @@
     {
       "id": "Enhancement",
       "name": "Strength",
-      "desc": "Attack Dice's roll increases by {0}."
+      "desc": "Attack Dice's roll increases by Count."
     },
     {
       "id": "Agility",
@@ -18,12 +18,12 @@
     {
       "id": "Endurance",
       "name": "Endurance",
-      "desc": "Defense Dice's roll increases by {0}."
+      "desc": "Defense Dice's roll increases by Count."
     },
     {
       "id": "Reduction",
       "name": "Feeble",
-      "desc": "Attack Dice's roll decreases by {0}."
+      "desc": "Attack Dice's roll decreases by Count."
     },
     {
       "id": "Binding",
@@ -138,7 +138,7 @@
     {
       "id": "Disarming",
       "name": "Disarm",
-      "desc": "Defense Dice's roll decreases by {0}"
+      "desc": "Defense Dice's roll decreases by count"
     },
     {
       "id": "ResultReduction",
@@ -154,8 +154,8 @@
     },
     {
       "id": "DefenseDown",
-      "name": "Defense Level Down",
-      "desc": "1/3rd of it is like 1 clash power for you if you're the same level",
+      "name": "not so defensive now, are you",
+      "desc": "enemy gains 1/3rd Clash Power if you're the same level or some shit",
       "summary": "Defense Level -{0}"
     },
     {
@@ -280,12 +280,12 @@
     },
     {
       "id": "AttackUp",
-      "name": "Offense Level Up",
+      "name": "1/3rd strength",
       "desc": "this is 1/3rd strength i think"
     },
     {
       "id": "AttackDown",
-      "name": "Offense Level Down ",
+      "name": "fuck your attacks",
       "desc": "lol, lmao"
     },
     {
@@ -565,8 +565,8 @@
     },
     {
       "id": "Poison",
-      "name": "Poison",
-      "desc": "At the end of the turn, take fixed damage by the Count, then halve the Count."
+      "name": "not for you, idiot",
+      "desc": "fuck you"
     },
     {
       "id": "Desire",

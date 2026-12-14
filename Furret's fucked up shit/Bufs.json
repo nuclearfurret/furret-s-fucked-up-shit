@@ -166,7 +166,7 @@
     {
       "id": "DefenseDown",
       "name": "not so defensive now, are you",
-      "desc": "enemy gains +1/3rd Clash Power if you're the same level or some shit",
+      "desc": "enemy gains 1/3rd Clash Power if you're the same level or some shit",
       "summary": "Defense Level -{0}"
     },
     {
@@ -177,13 +177,13 @@
     },
     {
       "id": "PlusCoinValueDown",
-      "name": "Plus Coin Drop",
+      "name": "ONE LESS COIN POWER",
       "desc": "Plus Coin Power -{0} for this turn.",
       "summary": "Plus Coin Power -{0}"
     },
     {
       "id": "MinusCoinValueDown",
-      "name": "Minus Coin Drop",
+      "name": "ONE LESS COIN POWER",
       "desc": "Minus Coin Power -{0} for this turn.",
       "summary": "Minus Coin Power -{0}"
     },
@@ -707,7 +707,7 @@
     },
     {
       "id": "Poison",
-      "name": "Poison",
+      "name": "not for you",
       "desc": "fuck you you are not getting this effect",
       "summary": "{0} HP damage"
     },
@@ -2735,7 +2735,7 @@
     },
     {
       "id": "HeishouComboCountHonglu",
-      "name": "Heishou Bolus Contamination [黑獣丸染]",
+      "name": "Overdosing [過度服藥]",
       "desc": "- Max Stack: 11\n- Empowers The Lord of Hongyuan Hong Lu based on which Heishou he activated combo with",
       "summary": "",
       "undefined": "-"
@@ -2997,49 +2997,49 @@
     },
     {
       "id": "CrushMarks",
-      "name": "Shattermark",
+      "name": "ow my head",
       "desc": "- Take +10% damage from Gluttony and Gloom Skills\n- SP Units: change their Panic Type to \"Shattermark\"\n- Non-SP Units: Clash Power -1\n- Turn End: Reduce 1 Stack\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value\n- Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types\n\n※ Shattermark Panic-type Effects\n- Low Morale: Clash Power -1, Defense Level -2 on self\n- Panic: Clash Power -2, Defense Level -3 on self",
       "summary": "Take +10% damage from Gluttony and Gloom Skills\n- SP Units: change their Panic Type to \"Shattermark\"\n- Non-SP Units: -10% chance to flip Heads for Plus Coins",
       "undefined": "-"
     },
     {
       "id": "CrushMarks_Main",
-      "name": "Shattermark",
+      "name": "ow my head",
       "desc": "Take +10% damage from Gluttony and Gloom Skills\n- SP Units: change their Panic Type to \"Shattermark\"\n- Turn End: Reduce 1 Stack",
       "summary": "Take +10% damage from Gluttony and Gloom Skills\n- Change Panic Type to \"Shattermark\"",
       "undefined": "-"
     },
     {
       "id": "CrushMarks_Sub",
-      "name": "Shattermark",
+      "name": "ow my head",
       "desc": "- Take +10% damage from Gluttony and Gloom Skills\n- Non-SP Units: Clash Power -1\n- Turn End: Reduce 1 Stack",
       "summary": "Take +10% damage from Gluttony and Gloom Skills\n- Clash Power -1",
       "undefined": "-"
     },
     {
       "id": "CrushMarks_LowMorale",
-      "name": "Shattermark",
+      "name": "ow my head",
       "desc": "- Low Morale\n- Clash Power -1, Defense Level -2",
       "summary": "Clash Power -1, Defense Level -2",
       "undefined": "-"
     },
     {
       "id": "CrushMarks_Panic",
-      "name": "Shattermark",
+      "name": "ow my head",
       "desc": "- Low Morale\n- Clash Power -2, Defense Level -3",
       "summary": "Clash Power -2, Defense Level -3",
       "undefined": "-"
     },
     {
       "id": "ChickenFightlust",
-      "name": "Battleblood Instinct",
+      "name": "i'm GONNA FUCKING KILL YOU",
       "desc": "- Max Stack: 20\n- For every Stack, deal +0.75% damage\n- For every 10 Stack, gain 1 Haste next turn",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "ProtectStanceRyoshu",
-      "name": "Protector's Stance",
+      "name": "Aura",
       "desc": "- Max Stack: 2\n- Take (Stack x 10)% less damage\n- Turn Start: Gain Shield by Poise on self (max 20)\n- Turn End: Gain 3 Poise Potency and +1 Poise Count; this unit's leftmost Skill Slot gains +5 Aggro next turn\n- Turn End: Lose 1 Stack",
       "summary": "Take less damage",
       "undefined": "-"
@@ -3143,7 +3143,7 @@
     },
     {
       "id": "LanternGregBigBird",
-      "name": "Lamp",
+      "name": "birb",
       "desc": "- Max Stack: 8\n- Turn End: Gain 1 Bind next turn for every 2 Stack (max 4)\n- Turn End: At max Stack, if there are enemies on the field, consume all Stack to activate the following effects next turn:\n• Gain +10 Aggro to the leftmost Slot\n• Inflict 3 Dazzle to the enemy(Core) with the most current HP",
       "summary": "Gain Bind next turn",
       "undefined": "-"
