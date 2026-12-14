@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "resist_weak",
+      "content": "oh my god he's fucking dead"
+    },
+    {
+      "id": "resist_vulnerable",
+      "content": "ouchie"
+    },
+    {
+      "id": "resist_normal",
+      "content": "ow"
+    },
+    {
+      "id": "resist_endure",
+      "content": "oof"
+    },
+    {
+      "id": "resist_resist",
+      "content": "fuck you"
+    },
+    {
+      "id": "resist_immune",
+      "content": "nope"
+    }
+  ]
+}

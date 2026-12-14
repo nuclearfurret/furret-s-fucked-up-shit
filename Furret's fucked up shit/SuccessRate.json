@@ -1,0 +1,52 @@
+{
+  "dataList": [
+    {
+      "id": "very-high",
+      "content": "LETS FUCKING GOOOOOO"
+    },
+    {
+      "id": "high",
+      "content": "FUCK YOU!!!"
+    },
+    {
+      "id": "normal",
+      "content": "coin flip"
+    },
+    {
+      "id": "low",
+      "content": "oh shit"
+    },
+    {
+      "id": "very-low",
+      "content": "AW FUCK"
+    },
+    {
+      "id": "impossible",
+      "content": "no u"
+    },
+    {
+      "id": "event-very-high",
+      "content": "FUCK THEM UP"
+    },
+    {
+      "id": "event-high",
+      "content": "GO GO GO"
+    },
+    {
+      "id": "event-normal",
+      "content": "Normal"
+    },
+    {
+      "id": "event-low",
+      "content": "boowomp"
+    },
+    {
+      "id": "event-very-low",
+      "content": "NOOOOOOOOOOOOOOOOOO"
+    },
+    {
+      "id": "event-impossible",
+      "content": "no u"
+    }
+  ]
+}

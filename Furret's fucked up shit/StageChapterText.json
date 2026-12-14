@@ -1,0 +1,280 @@
+{
+  "dataList": [
+    {
+      "id": "chapter_d_100",
+      "company": "D Corp.",
+      "area": "District 4",
+      "chapter": "Prologue",
+      "chapterNumber": "00",
+      "chaptertitle": "The one where we get our ass fucked",
+      "timeline": "984-01"
+    },
+    {
+      "id": "chapter_d_101",
+      "company": "D Corp.",
+      "area": "District 4",
+      "chapter": "Canto I",
+      "chapterNumber": "01",
+      "chaptertitle": "The one where we get Apple PTSD",
+      "timeline": "984-01"
+    },
+    {
+      "id": "chapter_j_102",
+      "company": "J Corp.",
+      "area": "District 10",
+      "chapter": "Canto II",
+      "chapterNumber": "02",
+      "chaptertitle": "LETS GO GAMBLING",
+      "timeline": "984-01"
+    },
+    {
+      "id": "chapter_k_103",
+      "company": "K Corp.",
+      "area": "District 11",
+      "chapter": "Canto III",
+      "chapterNumber": "03",
+      "chaptertitle": "clanker racism",
+      "timeline": "984-02"
+    },
+    {
+      "id": "chapter_k_9103",
+      "company": "K Corp.",
+      "area": "District 11",
+      "chapter": "Intervallo I",
+      "chapterNumber": "3.5",
+      "chaptertitle": "yummy",
+      "timeline": "984-03"
+    },
+    {
+      "id": "chapter_k_104",
+      "company": "K Corp.",
+      "area": "District 11",
+      "chapter": "Canto IV",
+      "chapterNumber": "04",
+      "chaptertitle": "The 'skip story node' ",
+      "timeline": "984-05"
+    },
+    {
+      "id": "chapter_u_9104",
+      "company": "U Corp.",
+      "area": "District 21",
+      "chapter": "Intervallo II",
+      "chapterNumber": "4.5",
+      "chaptertitle": "S.E.A.",
+      "timeline": "984-05"
+    },
+    {
+      "id": "chapter_u_105",
+      "company": "U Corp.",
+      "area": "District 21",
+      "chapter": "Canto V",
+      "chapterNumber": "05",
+      "chaptertitle": "ALL OF IT IS YOUR FAULT, ISHMAEL",
+      "timeline": "984-07"
+    },
+    {
+      "id": "chapter_u_9105",
+      "company": "U Corp.",
+      "area": "District 21",
+      "chapter": "Intervallo III",
+      "chapterNumber": "5.5",
+      "chaptertitle": "krima :)",
+      "timeline": "984-08"
+    },
+    {
+      "id": "chapter_u_9106",
+      "company": "U Corp.",
+      "area": "District 21",
+      "chapter": "",
+      "chapterNumber": "",
+      "chaptertitle": "Walpenis II",
+      "timeline": "984-09"
+    },
+    {
+      "id": "chapter_t_9107",
+      "company": "T Corp.",
+      "area": "District 20",
+      "chapter": "Intervallo III",
+      "chapterNumber": "5.5",
+      "chaptertitle": "Yield My Flesh\nto Claim Their Boner",
+      "timeline": "984-10"
+    },
+    {
+      "id": "chapter_t_106",
+      "company": "T Corp.",
+      "area": "District 20",
+      "chapter": "Canto VI",
+      "chapterNumber": "06",
+      "chaptertitle": "Heathcliff Distortion Simulator",
+      "timeline": "984-11"
+    },
+    {
+      "id": "chapter_t_9108",
+      "company": "T Corp.",
+      "area": "District 20",
+      "chapter": "",
+      "chapterNumber": "",
+      "chaptertitle": "Walpenis III",
+      "timeline": "984-11"
+    },
+    {
+      "id": "chapter_t_9109",
+      "company": "T Corp.",
+      "area": "District 20",
+      "chapter": "Intervallo IV",
+      "chapterNumber": "6.5",
+      "chaptertitle": "Fly, broken brother",
+      "timeline": "984-12"
+    },
+    {
+      "id": "chapter_t_9110",
+      "company": "T Corp.",
+      "area": "District 20",
+      "chapter": "Intervallo IV",
+      "chapterNumber": "6.5",
+      "chaptertitle": "The One where\nFaust loses her shit",
+      "timeline": "984-12"
+    },
+    {
+      "id": "chapter_p_9111",
+      "company": "P Corp.",
+      "area": "District 16",
+      "chapter": "",
+      "chapterNumber": "",
+      "chaptertitle": "Walpenis IV",
+      "timeline": "984-12"
+    },
+    {
+      "id": "chapter_p_9019",
+      "company": "P Corp.",
+      "area": "District 16",
+      "chapter": "",
+      "chapterNumber": "",
+      "chaptertitle": "Walpenis V",
+      "timeline": "984-12"
+    },
+    {
+      "id": "chapter_p_9114",
+      "company": "P Corp.",
+      "area": "District 16",
+      "chapter": "Intervallo V",
+      "chapterNumber": "7.5",
+      "chaptertitle": "We have an HQ?",
+      "timeline": "984-12"
+    },
+    {
+      "id": "chapter_h_9116",
+      "company": "H Corp.",
+      "area": "District 8",
+      "chapter": "Intervallo V",
+      "chapterNumber": "7.5",
+      "chaptertitle": "Close enough, welcome back 3 Act Sweeper Reception from hit game Library Of Runia",
+      "timeline": "985-01"
+    },
+    {
+      "id": "chapter_h_108",
+      "company": "H Corp.",
+      "area": "District 8",
+      "chapter": "Canto VIII",
+      "chapterNumber": "08",
+      "chaptertitle": "fuck it",
+      "timeline": "985-01"
+    },
+    {
+      "id": "chapter_p_9020",
+      "company": "H Corp.",
+      "area": "District 8",
+      "chapter": "",
+      "chapterNumber": "",
+      "chaptertitle": "Walpenis VI",
+      "timeline": "985-01"
+    },
+    {
+      "id": "chapter_h_9119",
+      "company": "H Corp.",
+      "area": "District 8",
+      "chapter": "Intervallo VI",
+      "chapterNumber": "8.5",
+      "chaptertitle": "Umamusume",
+      "timeline": "985-01"
+    },
+    {
+      "id": "chapter_h_9120",
+      "company": "H Corp.",
+      "area": "District 8",
+      "chapter": "8.5-EX",
+      "chapterNumber": "8.5",
+      "chaptertitle": "Pilgrimage of Compassion",
+      "timeline": "985-01"
+    },
+    {
+      "id": "chapter_h_109",
+      "company": "H Corp.",
+      "area": "District 8",
+      "chapter": "Canto IX",
+      "chapterNumber": "09",
+      "chaptertitle": "Fuck my parents",
+      "timeline": "985-02"
+    },
+    {
+      "id": "chapter_unknown_109",
+      "company": "??",
+      "area": "??",
+      "chapter": "Canto IX",
+      "chapterNumber": "09",
+      "chaptertitle": "Fuck my parents",
+      "timeline": "985-02"
+    },
+    {
+      "id": "chapter_unknown_9123",
+      "company": "??",
+      "area": "??"
+    },
+    {
+      "id": "chapter_h_9125",
+      "company": "??",
+      "area": "??",
+      "chapter": "Intervallo VII",
+      "chapterNumber": "9.5",
+      "chaptertitle": "More ring bullshit",
+      "timeline": "985-02"
+    },
+    {
+      "id": "chapter_unknown_9125",
+      "company": "??",
+      "area": "??",
+      "chapter": "Intervallo VII",
+      "chapterNumber": "9.5",
+      "chaptertitle": "More ring bullshit",
+      "timeline": "985-02"
+    },
+    {
+      "id": "chapter_n_9127",
+      "company": "N Corp.",
+      "area": "District 14",
+      "chapter": "Intervallo VII",
+      "chapterNumber": "9.5",
+      "chaptertitle": "YMFTCTB 2",
+      "timeline": "985-03"
+    },
+    {
+      "id": "chapter_n_110",
+      "company": "N Corp.",
+      "area": "District 14",
+      "chapter": "Canto X",
+      "chapterNumber": "10",
+      "chaptertitle": "eyes",
+      "timeline": "985-03"
+    },
+    {
+      "id": "chapter_n_9128",
+      "company": "N Corp.",
+      "area": "District 14",
+      "chapter": "Canto X",
+      "chapterNumber": "10",
+      "chaptertitle": "mersault twerking",
+      "timeline": "985-03"
+    }
+  ]
+}
+ 
