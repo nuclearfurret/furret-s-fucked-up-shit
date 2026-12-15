@@ -1,5 +1,7 @@
 Welcome to my mod! To install, simply press "Download ZIP" on the Code button, and then extract the "Furret's fucked up shit" folder out. Do be warned, this pack contains a lot of crude humor that may not sit well with you, so don't say I didn't warn you.
 
+Demo Video: https://youtu.be/BzoT0TPTTj0
+
 With every update, please take a look at my comments to see exactly what has changed. Or not, if you want to surprise yourself.
 
 Next, create a Lang folder in the LimbusCompany_Data folder. You can access it easily on Steam by pressing Manage -> Browse Local Files.
