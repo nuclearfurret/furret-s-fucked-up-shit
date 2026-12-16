@@ -1508,12 +1508,12 @@
     },
     {
       "id": "SinkingVulnerable",
-      "name": "Sinking Fragility",
+      "name": "+1 Sinking Potency",
       "desc": "Take +{0} damage from Sinking effects this turn."
     },
     {
       "id": "BurstProtection",
-      "name": "Rupture Protection",
+      "name": "-1 Rupture Potency",
       "desc": "Take -{0} damage from Rupture effects this turn."
     },
     {
@@ -3256,6 +3256,7 @@
     {
       "id": "BurningWoundYisang",
       "name": "Phase 2",
+      "excludeAutoLink": true,
       "desc": "- Offense Level +3, Defense Level -3\n- Take -25% damage from Unopposed Attacks\n- Turn Start: Gain 1 Burn and 1 Bleed\n- Deal +15% damage with Base Attack Skill's Unbreakable Coins",
       "summary": "",
       "undefined": "-",
@@ -3351,14 +3352,14 @@
     },
     {
       "id": "ThatIsRhythm",
-      "name": "Rhythm",
+      "name": "Rhythm From Hit Game Library Of Ruina",
       "desc": "- Max Stack: 5\n- Deal +2% damage for every Stack (max 10%)\n- Offense Level +1 for every Stack (max 5)\n- Defense Level -1 for every Stack (max -5)\n- Turn End: This effect expires",
       "summary": "",
       "undefined": "-"
     },
     {
       "id": "MeursaultBeeSpore",
-      "name": "Spore",
+      "name": "Spore From Hit Game Spore",
       "desc": "- Max Stack: 15\n- Turn End: Gain +1 Burn Count for every 5 Stack\n- Gain 1 Bind next turn",
       "summary": "",
       "undefined": "-"
@@ -4121,6 +4122,7 @@
     {
       "id": "RougeIshmaelEclose",
       "name": "Phase 2",
+      "excludeAutoLink": true,
       "desc": "- Min & Max Speed +1\n- Max HP increased by 25%\n- Take -10% damage from Skills\n- Base Skills inflict +1 more Bleed Potency on enemies",
       "summary": "",
       "undefined": "-",
