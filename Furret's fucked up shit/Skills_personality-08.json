@@ -1978,7 +1978,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Totally Badass Ass-kicking",
+          "name": "Totally Ass Bad-kicking",
           "desc": "[WhenUse] Heal 5 SP",
           "coinlist": [
             {
@@ -1993,7 +1993,7 @@
         },
         {
           "level": 2,
-          "name": "Totally Badass Ass-kicking",
+          "name": "Totally Ass Bad-kicking",
           "desc": "<style=\"highlight\">If target has 6+ ([Combustion] + [Laceration]), Coin Power +1</style>\n[WhenUse] Heal 5 SP",
           "coinlist": [
             {
@@ -2014,7 +2014,7 @@
         },
         {
           "level": 4,
-          "name": "Totally Badass Ass-kicking",
+          "name": "Totally Ass Bad-kicking",
           "desc": "If target has 6+ ([Combustion] + [Laceration]), Coin Power +1\n[WhenUse] Heal 5 SP<style=\"highlight\"></style>",
           "coinlist": [
             {
@@ -2043,7 +2043,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Crossing Dervish",
+          "name": "Crosscode",
           "desc": "[StartBattle] This Skill gains Offense Level by (highest Reson./2) (max 3; rounded down)\n[WhenUse] Gain +5 [Aggro] to this Slot next turn",
           "coinlist": [
             {
@@ -2069,7 +2069,7 @@
         },
         {
           "level": 2,
-          "name": "Crossing Dervish",
+          "name": "Crosscode",
           "desc": "<style=\"highlight\">If target has 6+ ([Combustion] + [Laceration]), Coin Power +1</style>\n[StartBattle] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down)\n[WhenUse] Gain +5 [Aggro] to this Slot next turn\n<style=\"highlight\">[WhenUse] If this unit has [HeatingWireIshmael], On Hit with 1st and 2nd Coins, inflict [Combustion] by the base amount of [Laceration] the Skill inflicts</style>",
           "coinlist": [
             {
@@ -2097,7 +2097,7 @@
         },
         {
           "level": 4,
-          "name": "Crossing Dervish",
+          "name": "Crosscode",
           "desc": "If target has 6+ ([Combustion] + [Laceration]), Coin Power +1\n[StartBattle] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down)\n<style=\"highlight\">- If there was an A-Reson. in the Reson. chain, double the amount of Offense Level gained from the above effect</style>\n[WhenUse] Gain +5 [Aggro] to this Slot next turn\n[WhenUse] If this unit has [HeatingWireIshmael], On Hit with 1st and 2nd Coins, inflict [Combustion] by the base amount of [Laceration] the Skill inflicts",
           "coinlist": [
             {
@@ -2133,7 +2133,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Violet~ Breaking Slam",
+          "name": "MOM! I GOT THEM NOW, GET 'EM!",
           "desc": "If target has 6+ ([Combustion] + [Laceration]), Coin Power +1\n[StartBattle] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down)\n[WhenUse] If this unit has [HeatingWireIshmael], On Hit with 1st, 2nd, and 4th Coins, inflict [Combustion] by the base amount of [Laceration] this Skill inflicts\n[WhenUse] At 5+ [ResentmentIshmael], Final Power +1\n[EndSkill] Consume all [ResentmentIshmael] on self",
           "coinlist": [
             {
@@ -2165,7 +2165,7 @@
         },
         {
           "level": 4,
-          "name": "Violet~ Breaking Slam",
+          "name": "MOM! I GOT THEM NOW, GET 'EM!",
           "desc": "If target has 6+ ([Combustion] + [Laceration]), Coin Power +1\n[StartBattle] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down)\n<style=\"highlight\">- If there was an A-Reson. in the Reson. chain, double the amount of Offense Level gained from the above effect</style>\n[WhenUse] If this unit has [HeatingWireIshmael], On Hit with 1st, 2nd, and 4th Coins, inflict [Combustion] by the base amount of [Laceration] this Skill inflicts\n[WhenUse] <style=\"highlight\">Final Power +1 for every 5 [ResentmentIshmael] on self (max 3)</style>\n[EndSkill] Consume all [ResentmentIshmael] on self\n<style=\"highlight\">[EndSkill] If this Skill was activated as a Counter Skill, gain 1 [HitDamageUp] next turn (once per turn)</style>",
           "coinlist": [
             {
@@ -2202,7 +2202,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "I'll Get You Back for This, Man",
+          "name": "I'll Get You Back for This, Man [cryingish.jpg]",
           "desc": "[StartBattle] Gain 25% of missing HP as Shield (once per turn)",
           "coinlist": [
             {
@@ -2223,7 +2223,7 @@
         },
         {
           "level": 4,
-          "name": "I'll Get You Back for This, Man",
+          "name": "I'll Get You Back for This, Man [cryingish.jpg]",
           "desc": "<style=\"highlight\">[StartBattle] At 6+ sum of Envy A-Reson., use 'Violet~ Breaking Slam' as Counter\n(Activates from the leftmost Skill Slot. Activates 2 times per turn)</style>\n[StartBattle] Gain 25% of missing HP as Shield (once per turn)",
           "coinlist": [
             {

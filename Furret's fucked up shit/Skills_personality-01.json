@@ -2894,7 +2894,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Furioso-Replica",
+          "name": "Furioso-Larping",
           "desc": "[WideAreaRampage]\nOnly 1 copy of this Skill can exist on the Dashboard\nIf this Skill is marked with [IndexPrescriptTargetMarkToEnemy], deal +10% damage\nThis Skill's Coin Power does not change; instead, for every net Coin Power increase, Final Power +5 (this Skill is not affected by [Paralysis])\nAt 6+ ([Breath] on self + [Sinking] on main target), Final Power +1\n[StartBattle]\n- Convert all Coins on this Skill to [SuperCoin]s\n- Inflict 1 [Sinking] or gain 1 [Breath] with every hit of this Skill\n- Does not gain [StackYisangSpecialSkill] for this turn\n[WhenUse]\n- Clash Power +3\n- Gain 3 [Breath] and +3 [Breath] Count\n[EndSkill]\n- Inflict 5 [Combustion], 3 [Binding], and 3 [Vulnerable] next turn to all targets this unit hit\n- Consume all [StackYisangSpecialSkill]",
           "coinlist": [
             {},
@@ -2919,7 +2919,7 @@
         },
         {
           "level": 4,
-          "name": "Furioso-Replica",
+          "name": "Furioso-Larping",
           "desc": "[WideAreaRampage]\nOnly 1 copy of this Skill can exist on the Dashboard\nIf this Skill is marked with [IndexPrescriptTargetMarkToEnemy], deal +10% damage\nThis Skill's Coin Power does not change; instead, for every net Coin Power increase, Final Power +5 <style=\"highlight\">and deal +25% damage</style> (this Skill is not affected by [Paralysis])\n<style=\"highlight\">Final Power +1 for every 6 ([Breath] on self + [Sinking] on main target) (max 2)</style>\n[StartBattle]\n- Convert all Coins on this Skill to [SuperCoin]s\n- Inflict 1 [Sinking] or gain 1 [Breath] with every hit of this Skill\n- Does not gain [StackYisangSpecialSkill] for this turn\n[WhenUse]\n- Clash Power +3\n- Gain 3 [Breath] and +3 [Breath] Count\n[EndSkill]\n- Inflict 5 [Combustion], 3 [Binding], and 3 [Vulnerable] next turn to all targets this unit hit\n- Consume all [StackYisangSpecialSkill]",
           "coinlist": [
             {},
@@ -3288,7 +3288,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Flaying",
+          "name": "Umbrella Thwack",
           "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[DefeatDuel] Gain Shield equal to 5% of this unit's max HP and gain +4 [ChargeNoirAlly] Count (once per turn)",
           "coinlist": [
             {
@@ -3309,7 +3309,7 @@
         },
         {
           "level": 2,
-          "name": "Flaying",
+          "name": "Umbrella Thwack",
           "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage</style>\n[DefeatDuel] Gain Shield equal to 5% of this unit's max HP and gain +4 [ChargeNoirAlly] Count (once per turn)",
           "coinlist": [
             {
@@ -3330,7 +3330,7 @@
         },
         {
           "level": 4,
-          "name": "Flaying",
+          "name": "Umbrella Thwack",
           "desc": "<style=\"highlight\">[WhenUse] Final Power +1 for every 4 ([Vibration] Potency + [MoodooJoesu]) on target (max 3)</style>\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +<style=\"highlight\">20</style>% damage\n[DefeatDuel] Gain Shield equal to 5% of this unit's max HP and gain +4 [ChargeNoirAlly] Count (once per turn)",
           "coinlist": [
             {
@@ -3356,7 +3356,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Splitting",
+          "name": "Naked Perverts Stomp",
           "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1",
           "coinlist": [
             {
@@ -3390,7 +3390,7 @@
         },
         {
           "level": 2,
-          "name": "Splitting",
+          "name": "Naked Perverts Stomp",
           "desc": "[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n<style=\"highlight\">[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage</style>",
           "coinlist": [
             {
@@ -3427,7 +3427,7 @@
         },
         {
           "level": 4,
-          "name": "Splitting",
+          "name": "Naked Perverts Stomp",
           "desc": "<style=\"highlight\">[WhenUse] If target has 6+ ([Vibration] Potency + [MoodooJoesu]), Coin Power +1</style>\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +1\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +<style=\"highlight\">20</style>% damage",
           "coinlist": [
             {
@@ -3469,7 +3469,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Leather Tumbling in Brain Fat: Original Sin Style",
+          "name": "Spread Out!",
           "desc": "[BeforeUse] At 6 [BulletJoesu], activate as [WideAreaRampage] and gain +2 Atk Weight (once per turn)\n\n[WhenUse] If the main target has 6+ ([Vibration] Potency + [MoodooJoesu]), Coin Power +1\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Final Power +2\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +10% damage\n[WhenUse] Deal +20% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)",
           "coinlist": [
             {
@@ -3506,7 +3506,7 @@
         },
         {
           "level": 4,
-          "name": "Leather Tumbling in Brain Fat: Original Sin Style",
+          "name": "Spread Out!",
           "desc": "[BeforeUse] At 6 [BulletJoesu], activate as [WideAreaRampage] and gain +2 Atk Weight (once per turn)\n\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Vibration] Potency + [MoodooJoesu]) on the main target (max 2)</style>\n[WhenUse] Consume 5 [ChargeNoirAlly] Count to gain Final Power +2\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Coin Power +1 and deal +<style=\"highlight\">20</style>% damage\n[WhenUse] Deal +<style=\"highlight\">30</style>% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)",
           "coinlist": [
             {
@@ -3595,7 +3595,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Punishing Burnishing Finishing",
+          "name": "HAHA, IRIWARA!",
           "desc": "[CantDuel]\n[WhenUse] Final Power +1 for every 4 ([Vibration] Potency + [MoodooJoesu]) on target (max 2)\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +2 and deal +20% damage\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +1 and deal +30% damage\n\n[EndSkill] Lose 3 [RuleSanction]",
           "coinlist": [
             {
@@ -3621,7 +3621,7 @@
         },
         {
           "level": 4,
-          "name": "Punishing Burnishing Finishing",
+          "name": "HAHA, IRIWARA!",
           "desc": "[CantDuel]\n[WhenUse] Final Power +1 for every 4 ([Vibration] Potency + [MoodooJoesu]) on target (max <style=\"highlight\">3</style>)\n[WhenUse] Consume 3 [ChargeNoirAlly] Count to gain Final Power +2 and deal +<style=\"highlight\">40</style>% damage\n[WhenUse] At 3+ [ChargeNoirAlly] Potency, Final Power +<style=\"highlight\">2</style> and deal +<style=\"highlight\">60</style>% damage\n\n[EndSkill] Lose 3 [RuleSanction]",
           "coinlist": [
             {
